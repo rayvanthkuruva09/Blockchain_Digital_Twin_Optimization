@@ -148,11 +148,4 @@ The project includes regression evaluation, cross-validation, hyperparameter tun
 
 
 
-\## Project Type
-
-
-
-Academic Project – Foundations of Data Management / Machine Learning and Optimization.
-
-
 
