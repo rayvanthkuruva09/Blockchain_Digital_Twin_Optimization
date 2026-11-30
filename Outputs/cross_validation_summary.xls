@@ -1,0 +1,13 @@
+Target,Model,Best_CV_RMSE,Mean_Train_RMSE
+synchronization_latency_ms,Ridge Regression,16.555439279854617,16.551256708928886
+synchronization_latency_ms,Random Forest,16.943167998400405,10.102619574419318
+synchronization_latency_ms,XGBoost,16.67947855745731,16.13637485771969
+synchronization_latency_ms,LightGBM,16.66048896278375,16.288770136390173
+storage_overhead_mb,Ridge Regression,24.998998413773286,24.992290141433916
+storage_overhead_mb,Random Forest,25.449632446233288,23.10993209249862
+storage_overhead_mb,XGBoost,25.195547330399,24.37996016808302
+storage_overhead_mb,LightGBM,25.191808202020717,24.602674573585595
+trust_score_accuracy_pct,Ridge Regression,0.8013799836133713,0.8012271491153365
+trust_score_accuracy_pct,Random Forest,0.8053660890057414,0.7547263648599247
+trust_score_accuracy_pct,XGBoost,0.8044428178207547,0.7833208922466494
+trust_score_accuracy_pct,LightGBM,0.8030824501744884,0.7950621338246888

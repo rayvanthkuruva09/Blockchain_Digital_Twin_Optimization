@@ -1,0 +1,4 @@
+Constraint,Predicted,Required,Pass
+Update success rate,98.81549011404557,>= 90%,True
+Transaction throughput,1296.1768649249245,>= 553.4000,True
+Malicious-node detection,93.62896985842751,>= 85%,True

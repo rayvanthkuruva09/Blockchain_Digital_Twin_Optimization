@@ -1,0 +1,4 @@
+Constraint Target,Related Main Objective,Model Family,Test MAE,Test RMSE,Test R2
+update_success_rate_pct,synchronization_latency_ms,Ridge Regression,0.6086830983570862,0.7654251543709465,0.8616474788281479
+transaction_throughput_tps,storage_overhead_mb,Ridge Regression,70.5545327279413,88.33676141428346,0.876337198627676
+detection_rate_malicious_nodes_pct,trust_score_accuracy_pct,Ridge Regression,2.3906312256882063,2.9938046951760557,0.23650184428074983

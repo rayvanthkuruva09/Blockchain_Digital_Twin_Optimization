@@ -1,0 +1,4 @@
+Objective,Baseline Prediction,Optimized Prediction,Improvement (positive is better),Interpretation
+synchronization_latency_ms,261.1360335289168,45.107069638545454,216.02896389037136,Reduction
+storage_overhead_mb,359.7823890734769,98.16857087355976,261.61381819991715,Reduction
+trust_score_accuracy_pct,96.85494222013786,98.4790235820248,1.6240813618869367,Increase (percentage points)

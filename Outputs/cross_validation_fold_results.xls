@@ -1,0 +1,61 @@
+Target,Model,Fold,Validation_RMSE
+synchronization_latency_ms,Ridge Regression,1,16.63249858410069
+synchronization_latency_ms,Ridge Regression,2,16.476422639115935
+synchronization_latency_ms,Ridge Regression,3,16.576566348287525
+synchronization_latency_ms,Ridge Regression,4,16.600742462839307
+synchronization_latency_ms,Ridge Regression,5,16.49096636492962
+synchronization_latency_ms,Random Forest,1,17.017577742739753
+synchronization_latency_ms,Random Forest,2,16.85950220981155
+synchronization_latency_ms,Random Forest,3,16.919298773322417
+synchronization_latency_ms,Random Forest,4,16.988288159700957
+synchronization_latency_ms,Random Forest,5,16.931173106427373
+synchronization_latency_ms,XGBoost,1,16.746111552834336
+synchronization_latency_ms,XGBoost,2,16.61057548262055
+synchronization_latency_ms,XGBoost,3,16.703708444245986
+synchronization_latency_ms,XGBoost,4,16.705838968708438
+synchronization_latency_ms,XGBoost,5,16.631158338877245
+synchronization_latency_ms,LightGBM,1,16.74141696263739
+synchronization_latency_ms,LightGBM,2,16.57031864074479
+synchronization_latency_ms,LightGBM,3,16.678526216262515
+synchronization_latency_ms,LightGBM,4,16.686888472828752
+synchronization_latency_ms,LightGBM,5,16.625294521445284
+storage_overhead_mb,Ridge Regression,1,25.151196131
+storage_overhead_mb,Ridge Regression,2,24.94924508975545
+storage_overhead_mb,Ridge Regression,3,24.82875889751055
+storage_overhead_mb,Ridge Regression,4,25.168395031202266
+storage_overhead_mb,Ridge Regression,5,24.897396919398165
+storage_overhead_mb,Random Forest,1,25.603642491806685
+storage_overhead_mb,Random Forest,2,25.40005450989716
+storage_overhead_mb,Random Forest,3,25.28446667153363
+storage_overhead_mb,Random Forest,4,25.573033839217924
+storage_overhead_mb,Random Forest,5,25.38696471871104
+storage_overhead_mb,XGBoost,1,25.33051517168104
+storage_overhead_mb,XGBoost,2,25.144407456287908
+storage_overhead_mb,XGBoost,3,25.014369052062932
+storage_overhead_mb,XGBoost,4,25.387730626078355
+storage_overhead_mb,XGBoost,5,25.100714345884757
+storage_overhead_mb,LightGBM,1,25.35258104591777
+storage_overhead_mb,LightGBM,2,25.13159531954483
+storage_overhead_mb,LightGBM,3,25.01518724396981
+storage_overhead_mb,LightGBM,4,25.397118709142912
+storage_overhead_mb,LightGBM,5,25.06255869152825
+trust_score_accuracy_pct,Ridge Regression,1,0.7927363007888723
+trust_score_accuracy_pct,Ridge Regression,2,0.8076305934091131
+trust_score_accuracy_pct,Ridge Regression,3,0.7972142741208175
+trust_score_accuracy_pct,Ridge Regression,4,0.802137276030621
+trust_score_accuracy_pct,Ridge Regression,5,0.8071814737174322
+trust_score_accuracy_pct,Random Forest,1,0.7972097431429803
+trust_score_accuracy_pct,Random Forest,2,0.8115173377639219
+trust_score_accuracy_pct,Random Forest,3,0.8007339144242601
+trust_score_accuracy_pct,Random Forest,4,0.8057152912928348
+trust_score_accuracy_pct,Random Forest,5,0.8116541584047097
+trust_score_accuracy_pct,XGBoost,1,0.7970025092334355
+trust_score_accuracy_pct,XGBoost,2,0.8113287700346672
+trust_score_accuracy_pct,XGBoost,3,0.7991910122326418
+trust_score_accuracy_pct,XGBoost,4,0.8043618429604532
+trust_score_accuracy_pct,XGBoost,5,0.8103299546425757
+trust_score_accuracy_pct,LightGBM,1,0.7948875060514972
+trust_score_accuracy_pct,LightGBM,2,0.8094408273885497
+trust_score_accuracy_pct,LightGBM,3,0.7984230774158554
+trust_score_accuracy_pct,LightGBM,4,0.8035309006712866
+trust_score_accuracy_pct,LightGBM,5,0.8091299393452529
